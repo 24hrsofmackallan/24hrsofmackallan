@@ -2,12 +2,14 @@
 
 **Entry-level AI, web development, and software engineering student**
 
-I am building a strong foundation in software development and learning how to apply AI to practical problems. I am especially interested in Python, machine learning, automation, and creating accessible web experiences.
+I am building a strong foundation in software development and learning how to apply AI to practical problems. I am especially interested in Python, JavaScript, local LLMs, machine learning, automation, and creating accessible web experiences.
 
-## What I'm learning
+## What I've used
 
-- Python and programming fundamentals
+- Python for programming and AI experiments
+- JavaScript for interactive web development
 - HTML and responsive web development
+- Ollama and local LLM models
 - Git and GitHub workflows
 - Core machine learning concepts
 - Building small, practical AI projects
@@ -22,14 +24,15 @@ A first HTML website created while learning web development fundamentals.
 ## Current goals
 
 - Complete small projects that solve real problems
-- Learn Python and data fundamentals
+- Strengthen Python and JavaScript skills
 - Build an end-to-end machine learning project
+- Create useful applications with local LLMs and Ollama
 - Improve documentation and project reproducibility
 - Collaborate on open-source and team projects
 
 ## Tools
 
-`HTML` `Git` `GitHub`
+`Python` `JavaScript` `HTML` `Ollama` `LLMs` `Git` `GitHub`
 
 ## Let's connect
 
