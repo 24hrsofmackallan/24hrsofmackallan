@@ -34,5 +34,3 @@ A first HTML website created while learning web development fundamentals.
 ## Let's connect
 
 Open to student opportunities, entry-level roles, internships, and collaborative learning projects.
-
-> **Tip:** Replace the username below with an actual email or LinkedIn profile when available.
